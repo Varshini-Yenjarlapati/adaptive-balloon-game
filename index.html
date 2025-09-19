@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ballon Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video id="web_cam" autoplay muted playsinline></video>
+    <div class="balloons-container">
+    </div>
+    <div class="scoreboard">
+       Score: <span id="score"> 0</span>
+    </div>
+    <div class="emotion-display">
+        Emotion: <span id="emotion">None</span>
+    </div>
+
+    <div id="game-over">
+        <h1>Game Over! Refresh to play again.</h1>
+    </div>
+    <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+    <script defer src="app.js"></script>
+
+    
+</body>
+</html>
